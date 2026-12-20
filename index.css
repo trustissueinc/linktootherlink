@@ -1,0 +1,19 @@
+html{
+    background-color:rgb(160, 171, 160);
+}
+h1{
+    text-align:center;
+    font-size: 60px;
+}
+div{
+display:flex;
+justify-content:center;
+width:100%;
+height:100%;
+}
+button{
+    border-radius:50%;
+    width:400px;
+    height:400px;
+    
+}
