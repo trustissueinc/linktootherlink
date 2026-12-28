@@ -6,6 +6,18 @@
         <title>DO NOT TOUCH</title>
     </head>
     <body>
-       <iframe width="560" height="315" src="https://www.youtube.com/embed/zL19uMsnpSU?si=WHomDM9Z127A7wBh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <div id="player"></div>
+        <script src="https://www.youtube.com/embed/zL19uMsnpSU?si=vSUGo3OLMhnfJil6"></script>
+        <script
+            function onYouTubeIFrameAPIReady() {
+                new YT.Player('player', {
+                    videoId:'zL19uMsnpSU?si=iLye4gzClNLuYyPI',
+                    playerVars: { autoplay: 1, mute: 1, playsinline: 1 },
+                    events: {
+                        onReady: e => { e.target.mute(); e.target.playVideo(); }
+                    }
+                });
+            }
+        </script>
     </body>
 </html>
